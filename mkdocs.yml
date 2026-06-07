@@ -1,0 +1,43 @@
+site_name: '朝鲜半岛观察日志'
+site_description: '关于韩国政治时政思考、历史考证与政治学迷思的个人博客'
+site_author: '齐煜'
+copyright: 'Copyright &copy; 2026 齐煜'
+
+theme:
+  name: 'material'
+  language: 'zh'
+  palette:
+    - scheme: 'default'
+      primary: 'indigo'
+      accent: 'deep orange'
+      toggle:
+        icon: 'material/weather-sunny'
+        name: '切换至暗色模式'
+    - scheme: 'slate'
+      primary: 'indigo'
+      accent: 'deep orange'
+      toggle:
+        icon: 'material/weather-night'
+        name: '切换至亮色模式'
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.suggest
+    - search.highlight
+
+plugins:
+  - search
+
+nav:
+  - 首页: index.md
+  - 时政思考: current-affairs.md
+  - 历史考证: historical.md
+  - 政治学迷思: political-theory.md
+  - 关于: about.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - attr_list
+  - md_in_html
