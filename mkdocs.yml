@@ -32,6 +32,7 @@ nav:
   - 首页: index.md
   - 时政思考: current-affairs.md
   - 历史考证: 
+    - 文章目录：historical.md
     - 关于中韩建交的思考：history/china-korea-1992.md
   - 政治学迷思: political-theory.md
   - 关于: about.md
